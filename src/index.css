@@ -3,11 +3,23 @@
   line-height: 1.5;
   font-weight: 400;
   color: #111827;
-  background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+  background: linear-gradient(135deg, #f8fafc 0%, #ececfb 100%);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  --accent: #1f2937;
+  --surface: #ffffff;
+  --surface-muted: #f8fafc;
+  --border: #d8dee9;
+  --text-strong: #111827;
+  --text-muted: #475569;
+  --danger: #b91c1c;
+  --warning: #b45309;
+  --success: #166534;
+  --radius: 0.75rem;
+  --radius-large: 1rem;
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
 }
 
 * {
@@ -18,6 +30,7 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  background: linear-gradient(135deg, #f8fafc 0%, #ececfb 100%);
 }
 
 #root {
@@ -26,6 +39,7 @@ body {
 
 button,
 input,
-select {
+select,
+textarea {
   font: inherit;
 }
